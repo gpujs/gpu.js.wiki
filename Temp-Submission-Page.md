@@ -26,4 +26,4 @@
 
 **Website Link:** github.com/robertleeplummerjr
 
-**Display Pic:** 
+**Display Pic:** ![](https://avatars0.githubusercontent.com/u/679099?v=4&s=460)
