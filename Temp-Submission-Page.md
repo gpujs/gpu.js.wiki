@@ -1,10 +1,12 @@
 ## Template:
 
-**Display Name:** For the website
+**Display Name:** As displayed on the website
 
 **Bio/Description:** Maybe 1-3 paragraphs would be great
 
-**Website Link:** any link
+**Website Link:** Any link
+
+**Display Pic:** Any squarish pic
 
 ---
 
@@ -13,3 +15,5 @@
 **Bio/Description:** I'm going to have to think of something...
 
 **Website Link:** fazli.sapuan.org
+
+**Display Pic:** 
