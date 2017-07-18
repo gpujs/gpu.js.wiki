@@ -17,3 +17,13 @@
 **Website Link:** fazli.sapuan.org
 
 **Display Pic:** 
+
+---
+
+**Display Name:** Robert Lee Plummer Jr.
+
+**Bio/Description:** I like to tinker.  I enjoy logic.  From an early age, I was taking stuff apart and getting in trouble, now I do it with code.  Phrases I like to use: Can it be done better?  Impossible is fun.  There is always a way, even if there is not.
+
+**Website Link:** github.com/robertleeplummerjr
+
+**Display Pic:** 
