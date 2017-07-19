@@ -32,7 +32,7 @@
 
 **Display Name:** Abhishek Soni
 
-**Bio/Description:** I like epiphanies. I have a crush on JS and I also like painting scratches on paper. I am on a mission to shatter mental illnesses using computers. I think I just had an epiphany.
+**Bio/Description:** I have a crush on JS and like painting scratches on paper. I am on a mission to shatter mental illnesses using computers. Persistence can solve a lot of problems.
 
 **Website Link:** codeprose.me
 
