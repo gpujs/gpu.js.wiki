@@ -32,7 +32,7 @@
 
 **Display Name:** Abhishek Soni
 
-**Bio/Description:** I have a crush on JS and like painting scratches on paper. I am on a mission to shatter mental illnesses using computers. Persistence can solve a lot of problems.
+**Bio/Description:** I have a crush on JS and like painting scratches on paper. I believe persistence can solve a lot of problems. I am on a mission to shatter mental illnesses using computers.
 
 **Website Link:** codeprose.me
 
