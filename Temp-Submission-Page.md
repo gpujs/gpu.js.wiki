@@ -27,3 +27,15 @@
 **Website Link:** github.com/robertleeplummerjr
 
 **Display Pic:** ![](https://avatars0.githubusercontent.com/u/679099?v=4&s=460)
+
+---
+
+**Display Name:** Abhishek Soni
+
+**Bio/Description:** I like epiphanies. I have a crush on JS and I also like painting scratches on paper. I am on a mission to shatter mental illnesses using computers. I think I just had an epiphany.
+
+**Website Link:** codeprose.me
+
+**Display Pic:** ![](https://avatars2.githubusercontent.com/u/4340071?v=4&s=460)
+
+---
