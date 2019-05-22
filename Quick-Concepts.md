@@ -113,3 +113,16 @@ There is no easy way to get around making something work for the GPU, it isn't m
 NOTE: You can be assured that "magic" (aka black magic, voodoo, or "clever" API's that are not well tested) is in fact evil, and the "magic", referred to above, is simply in reference to the efficient and effective API, the unit tests proving the API is sufficient, and the speed at which GPU.js is able to calculate values.
 
 As a utility of converting your CPU code to GPU, which can be somewhat overwhelming if one is not accustomed to thinking in "threads", https://github.com/gpujs/matrix-log.js was built.  It is a tool for manually converting a function to from CPU to GPU and to learn by way of visual representation either environment's dependencies when executing.  Often times, after finally converting your code to the GPU, you (perhaps it is just me) may feel that the GPU is in fact the way it should have been written to begin with, and that the CPU code is actually quite "clever" (aka in some cases as magic), as it is joining our finite and primitive human understanding of math to the rule of reading a book: top left to bottom right.
+
+
+## Fallback
+The term "fallback" is used to describe how GPU.js utilizes GPU technologies.  The intent is that GPU.js will execute what you have built with it no matter what, using the best means possible.
+
+For web browsers:
+1. When WebGL2 is available, it is used
+2. When WebGL2 is not available WebGL1 will be used
+3. When WebGL1 is not available CPU will be used
+
+For NodeJS:
+1. When HeadlessGL is available, it is used
+2. When HeadlessGL is not available CPU will be used
