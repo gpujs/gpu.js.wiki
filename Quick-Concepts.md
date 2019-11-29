@@ -4,7 +4,7 @@
 
 The GPU requires a lot (relatively speaking) of preparation to work affectively.  It can take years to master, we prefer to not have to make everyone do that.
 
-Note: You can see what GPU.js up to, at any point in time, by calling: `kernel.toString()` and see exactly how your kernel is talking with the GPU.  You will quickly see that a simple 1 function in GPU.js requires many hundreds of lines.
+Note: You can see what GPU.js up to, at any point in time, by calling: `kernel.toString(...args)` and see exactly how your kernel is talking with the GPU.  You will quickly see that a simple 1 function in GPU.js requires many hundreds of lines.
 
 The concept is then matching performant javascript to a counter practice that would work on the graphics processor as a pseudo lambda function.
 
