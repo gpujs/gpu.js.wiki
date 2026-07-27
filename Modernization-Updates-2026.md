@@ -1,5 +1,3 @@
-# Modernization Updates 2026
-
 GPU.js was dormant for a long time. The last release before 2026 was **2.11.2
 in January 2021**. This page summarises the work done since the project resumed
 in July 2026 — what was fixed, what now guards it, and why the dependency
