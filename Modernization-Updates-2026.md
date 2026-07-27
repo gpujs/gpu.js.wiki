@@ -171,7 +171,7 @@ three and its dependency tree from roughly 1,900 packages to 325.
 
 This deserves its own section, because in 2026 it is not a theoretical concern.
 
-**Installed packages went from 717 to 305 — a 58% reduction.**
+**Installed packages went from 717 to 302 — a 58% reduction.**
 
 That number is the point. Every package in a dependency tree is code that runs
 on a maintainer's machine and in CI, usually with a lifecycle script, usually
@@ -188,6 +188,22 @@ Where it came from:
   lines of Node.
 - **browserify** — a further **150 packages**, replaced by rolldown's 4.
 - **`@gpujs/benchmark`** independently went from **114 transitive packages to 4**.
+
+`@gpujs/benchmark` also shows how lopsided this can get. Its entire `lodash`
+dependency existed for **two `cloneDeep` calls**, both on objects loaded from a
+`.json` file — 64 and 24 bytes, containing nothing but nested objects and
+strings. `structuredClone` is exactly equivalent for that, and lodash turned
+out to be **94% of the published bundle**:
+
+| bundle | with lodash (gzip) | with `structuredClone` (gzip) | |
+| --- | --- | --- | --- |
+| `benchmark.js` | 97,559 | 6,259 | −93.6% |
+| `benchmark.min.js` | 28,750 | 3,565 | −87.6% |
+
+4.9 MB on disk to deep-clone 88 bytes of JSON. Its runtime dependencies are now
+`performance-now` and `readline-sync`. For comparison, replacing the *bundler*
+in the same repository was worth −2.8% — the dependency audit was worth thirty
+times more than the tooling upgrade.
 
 One fix deserves calling out on its own: **`ordered-read-streams` was listed in
 `dependencies`, not `devDependencies`.** It existed solely so `gulpfile.js` could
@@ -212,6 +228,9 @@ Three things have changed about the environment GPU.js runs in:
 2. **Provenance is becoming table stakes.** Consumers increasingly need an answer
    to "what is in this and where did it come from". *Four runtime dependencies*
    is an answer. *Several hundred, plus a lockfile* is not.
+   And note where the wins actually came from: swapping bundlers moved single
+   digits, while asking *why is this dependency here at all* moved 94%. New
+   tooling is the smaller half of the job.
 3. **Abandonment is itself a security posture.** Unmaintained build tooling does
    not stay still — it accumulates advisories with no upstream fix, and the only
    remedies become pinning something vulnerable indefinitely or an emergency
