@@ -1,3 +1,11 @@
+# Pages
+
+- [Modernization Updates 2026](Modernization-Updates-2026) — what changed since the project resumed in 2026: bugs fixed, real-device CI, and a 58% smaller dependency tree
+- [Quick Concepts](Quick-Concepts)
+- [Bitwise Notes](Bitwise-Notes)
+- [Encoder details](Encoder-details)
+- [Automatic Documentation](Automatic-Documentation)
+
 # Rough Road Map:
 
 1. Rule WebGL in JS
